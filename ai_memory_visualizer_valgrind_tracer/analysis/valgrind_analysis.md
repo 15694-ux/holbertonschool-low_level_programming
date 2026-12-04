@@ -2,6 +2,7 @@
 
 ## heap_example
 The Valgrind output for heap example indicates there is a memory leak as a result of a block of allocated memory not being freed before program exits.
+As memory was allocated but not free'd, it lead to the resulting leak.
 
 ```
 ==1024== Memcheck, a memory error detector
@@ -34,7 +35,9 @@ heap_example: allocations and a deliberate leak
 ```
 
 ## aliasing_example
-the Valgrind output for aliasing example indicates that there is a use after free error as a result of memory being freed then attempting to call it after it was freed.
+The Valgrind output for aliasing example indicates that there is a use after free error as a result of memory being freed then attempting to call it after it was freed.
+Having free'd the memory that 'a' was pointing to left both 'a' and 'b' with no address to point to. All attempts to read/write to this address would result in undefined behaviour.
+ 
 
 ```
 ==738== Memcheck, a memory error detector
