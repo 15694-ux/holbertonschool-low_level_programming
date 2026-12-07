@@ -19,7 +19,7 @@ dlistint_t *get_dnodeint_at_index(dlistint_t *head, unsigned int index)
 		else
 		{
 			i = i + 1;
-			head = head + 1;
+			head = head->next;
 		}
 	}
 	return (NULL);
