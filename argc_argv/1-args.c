@@ -9,7 +9,7 @@
  */
 int main(int argc, char *argv[])
 {
-	(void)argv;
-	printf("%d\n", argc - 1);
+	(void)argv; /** argv unusued, this prevents the unused parameter from erroring compiler **/
+	printf("%d\n", argc - 1); /** argc - 1 prevent program from printing program name **/
 	return (0);
 }

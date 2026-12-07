@@ -1,0 +1,11 @@
+{
+"[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 8,
+    "editor.insertSpaces": false
+},
+"C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, UseTab: Always, IndentWidth: 8, TabWidth: 8, BreakBeforeBraces: Linux, AllowShortFunctionsOnASingleLine: None, IndentCaseLabels: false }"
+"C_Cpp.formatting": "clangFormat",
+"C_Cpp.clang_format_style": "{ BasedOnStyle: LLVM, BreakBeforeBraces: Allman, IndentWidth: 8, TabWidth: 8, UseTab: Always, ColumnLimit: 80, AllowShortFunctionsOnASingleLine: None, AllowShortLoopsOnASingleLine: false, AllowShortIfStatementsOnASingleLine: Never }",
+}

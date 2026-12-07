@@ -9,9 +9,9 @@
  */
 int sum_them_all(const unsigned int n, ...)
 {
-	unsigned int num;
+	unsigned int num; /** uns int var **/
 	int total;
-	va_list arg;
+	va_list arg; /** Assigns variable for va_ lines to use **/
 
 	va_start(arg, n);
 
