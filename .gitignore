@@ -48,3 +48,7 @@ variadic_functions/0-sum_them_all.c
 argc_argv/1-args.c
 singly_linked_lists/0-print_list.c
 variadic_functions/0-sum_them_all.c
+doubly_linked_lists/1-main.c
+doubly_linked_lists/2-main.c
+doubly_linked_lists/b
+doubly_linked_lists/c
