@@ -74,3 +74,17 @@ hash_tables/c
 hash_tables/d
 hash_tables/e
 hash_tables/f
+secure_data_handling/main.c
+secure_data_handling/main.c:Zone.Identifier
+secure_data_handling/main.o
+secure_data_handling/Makefile
+secure_data_handling/Makefile.txt:Zone.Identifier
+secure_data_handling/secure_store
+secure_data_handling/session.c:Zone.Identifier
+secure_data_handling/session.h
+secure_data_handling/session.h:Zone.Identifier
+secure_data_handling/session.o
+secure_data_handling/store.c:Zone.Identifier
+secure_data_handling/store.h
+secure_data_handling/store.h:Zone.Identifier
+secure_data_handling/store.o
