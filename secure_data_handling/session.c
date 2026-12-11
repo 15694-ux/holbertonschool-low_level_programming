@@ -46,8 +46,8 @@ int session_set_data(session_t *s, const unsigned char *data, size_t data_len)
 {
 	unsigned char *tmp;
 
-	if (!s)
-		return 0;
+	if (s == NULL || (data == NULL && data_len > 0))
+		return (0);
 
 	if (data_len == 0)
 	{
@@ -57,16 +57,14 @@ int session_set_data(session_t *s, const unsigned char *data, size_t data_len)
 		return 1;
 	}
 
-	tmp = (unsigned char *)realloc(s->data, data_len);
+	tmp = (unsigned char *)malloc(data_len);
+	if (tmp == NULL)
+		return (0);
+
+	memcpy(tmp, data, data_len);
+	free(s->data);
 	s->data = tmp;
 
-	if (!s->data)
-	{
-		s->data_len = 0;
-		return 0;
-	}
-
-	memcpy(s->data, data, data_len);
 	s->data_len = data_len;
 	return 1;
 }
