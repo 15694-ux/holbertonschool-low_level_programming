@@ -19,7 +19,7 @@ typedef struct hash_node_s
 } hash_node_t;
 
 /**
- * struct _hash_table_s - Data structure
+ * struct hash_table_s - Data structure
  * @size: Szie of array
  * @array: Array of pointers in linked list
  */
