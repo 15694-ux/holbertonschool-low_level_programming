@@ -28,7 +28,7 @@ hash_table_t *hash_table_create(unsigned long int size)
 	i = 0;
 	while (i < size)
 	{
-		hasht_array[i] = NULL;
+		hasht->array[i] = NULL;
 		i = i + 1;
 	}
 	return (hasht);
