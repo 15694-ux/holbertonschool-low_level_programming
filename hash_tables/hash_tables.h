@@ -11,23 +11,25 @@
  * @value: Value of the key
  * @next: Pointer to next node
  */
-typedef struct hash_node_s
+typedef struct hash_node_s;
 {
 	char *key;
 	char *value;
 	struct hash_node_s *next;
-} hash_node_t
+}
+hash_node_t;
 
-    /**
-     * struct _hash_table_s - Data structure
-     * @size: Szie of array
-     * @array: Array of pointers in linked list
-     */
-    typedef struct hash_table_s
+/**
+ * struct _hash_table_s - Data structure
+ * @size: Szie of array
+ * @array: Array of pointers in linked list
+ */
+typedef struct hash_table_s;
 {
 	unsigned long int size;
 	hash_node_t **array;
-} hash_table_t;
+}
+hash_table_t;
 
 hash_table_t *hash_table_create(unsigned long int size);
 unsigned long int hash_djb2(const unsigned char *str);
