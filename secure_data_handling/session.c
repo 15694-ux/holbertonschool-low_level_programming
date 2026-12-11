@@ -11,7 +11,7 @@ session_t *session_create(const char *id, unsigned int uid,
 		return (NULL);
 	s = (session_t *)malloc(sizeof(*s));
 	if (!s)
-		return NULL;
+		return (NULL);
 
 	s->id = strdup(id);
 
@@ -39,7 +39,6 @@ session_t *session_create(const char *id, unsigned int uid,
 		s->data = NULL;
 		s->data_len = 0;
 	}
-
 	return s;
 }
 
