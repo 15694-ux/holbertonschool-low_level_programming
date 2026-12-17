@@ -29,7 +29,6 @@ ssize_t read_textfile(const char *filename, size_t letters)
 		close(fd);
 		return (0);
 	}
-
 	/* Read up to letters bytes from the file into the buffer */
 	bytes_read = read(fd, buffer, letters);
 	if (bytes_read == -1)
@@ -38,13 +37,11 @@ ssize_t read_textfile(const char *filename, size_t letters)
 		close(fd);
 		return (0);
 	}
-
 	/* Write the bytes that were read to standard output */
 	bytes_written = write(STDOUT_FILENO, buffer, bytes_read);
 	/* Free the buffer and close the file */
 	free(buffer);
 	close(fd);
-
 	/* Return 0 if the write failed or was incomplete */
 	if (bytes_read != bytes_written)
 		return (0);
