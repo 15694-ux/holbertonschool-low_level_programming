@@ -7,7 +7,7 @@
  *
  * Return: Natural square root of n, or -1 if none exists
  */
-static int sqrt_helper(int n, int i)
+int sqrt_helper(int n, int i)
 {
 	/* Return i if the square of i equals n */
 	if (((long)i * i) == n)
