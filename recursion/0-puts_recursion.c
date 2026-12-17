@@ -14,12 +14,7 @@ void _puts_recursion(char *s)
 		/* Print the character that s is pointing to right now */
 		_putchar(*s);
 
-		/** Move s to the next character, then call this function again
-		 * Unlike i++ (i = i + 1) this iterates before loop
-		 * i++ and ++i both write as i = i _ 1, but ++i changes a
-		 * variable, example- x = i in case of x = i, i++, x = 5.
-		 * in case of x = i, ++i, x = 6
-		 */
+		/* Move s to next character, then call this function again */
 		_puts_recursion(++s);
 	}
 	else
@@ -28,3 +23,8 @@ void _puts_recursion(char *s)
 		_putchar('\n');
 	}
 }
+
+/* Unlike i++ (i = i + 1) this iterates before loop */
+/* i++ and ++i both write as i = i _ 1, but ++i changes a */
+/* variable, example- x = i in case of x = i, i++, x = 5. */
+/* in case of x = i, ++i, x = 6 */
