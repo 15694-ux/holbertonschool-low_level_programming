@@ -1,23 +1,23 @@
 #include "main.h"
 
 /**
- * sqrt_helper - Searches for the natural square root of n
- * @n: Number to find the square root of
- * @i: Current number being tested
+ * sqrt_helper - searches for the natural square root of n
+ * @n: number to find the square root of
+ * @i: current number being tested
  *
- * Return: Natural square root of n, or -1 if none exists
+ * Return: natural square root of n, or -1 if none exists
  */
 int sqrt_helper(int n, int i)
 {
-	/* Return i if the square of i equals n */
+	/* return i if the square of i equals n */
 	if (((long)i * i) == n)
 		return (i);
 
-	/* Return -1 if the square of i is greater than n */
+	/* return -1 if the square of i is greater than n */
 	if (((long)i * i) > n)
 		return (-1);
 
-	/* Test the next value of i */
+	/* test the next value of i */
 	return (sqrt_helper(n, i + 1));
 }
 
