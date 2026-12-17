@@ -10,19 +10,14 @@ ssize_t read_textfile(const char *filename, size_t letters)
 {
 	int fd;
 	char *buffer;
-	ssize_t bytes_read;
-	ssize_t bytes_written;
+	ssize_t bytes_read, bytes_written;
 
-	/* Return 0 if no filename is provided */
 	if (filename == NULL)
 		return (0);
-
 	/* Open the file for reading only */
 	fd = open(filename, O_RDONLY);
 	if (fd == -1)
 		return (0);
-
-	/* Allocate a buffer of letters bytes */
 	buffer = malloc(letters);
 	if (buffer == NULL)
 	{
@@ -37,12 +32,10 @@ ssize_t read_textfile(const char *filename, size_t letters)
 		close(fd);
 		return (0);
 	}
-	/* Write the bytes that were read to standard output */
 	bytes_written = write(STDOUT_FILENO, buffer, bytes_read);
 	/* Free the buffer and close the file */
 	free(buffer);
 	close(fd);
-	/* Return 0 if the write failed or was incomplete */
 	if (bytes_read != bytes_written)
 		return (0);
 
